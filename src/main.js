@@ -162,8 +162,13 @@ if (stage && thumbs) {
 /* Charts */
 initCharts();
 
-/* Optional GA4 (off until an ID is set) */
-if (GA4_ID) {
+/* Optional GA4 (off until an ID is set).
+   Nothing loads and no cookies are set until a visitor clicks "Allow".
+   Their choice is kept in localStorage; "Cookie settings" in the footer reopens it. */
+const CONSENT_KEY = 'analytics-consent';
+
+function loadGA4() {
+  if (window.gtag) return;
   const s = document.createElement('script');
   s.async = true;
   s.src = `https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`;
@@ -171,5 +176,38 @@ if (GA4_ID) {
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
-  window.gtag('config', GA4_ID);
+  window.gtag('config', GA4_ID, { anonymize_ip: true });
+}
+
+function consentBanner() {
+  let bar = document.getElementById('consent');
+  if (bar) { bar.hidden = false; return; }
+  bar = document.createElement('div');
+  bar.id = 'consent';
+  bar.className = 'consent';
+  bar.setAttribute('role', 'region');
+  bar.setAttribute('aria-label', 'Cookie choice');
+  bar.innerHTML = `<p>Can I use Google Analytics cookies to see which parts of this site get read? Nothing is set unless you allow it.</p>
+    <div class="consent__btns"><button type="button" class="btn btn--ghost" data-c="no">No thanks</button><button type="button" class="btn" data-c="yes">Allow</button></div>`;
+  bar.addEventListener('click', e => {
+    const c = e.target.closest('[data-c]')?.dataset.c;
+    if (!c) return;
+    const was = localStorage.getItem(CONSENT_KEY);
+    localStorage.setItem(CONSENT_KEY, c);
+    bar.hidden = true;
+    if (c === 'yes') loadGA4();
+    else if (was === 'yes') location.reload(); // drop an already-loaded tag
+  });
+  document.body.appendChild(bar);
+}
+
+if (GA4_ID) {
+  const choice = localStorage.getItem(CONSENT_KEY);
+  if (choice === 'yes') loadGA4();
+  else if (!choice) consentBanner();
+  const settings = document.getElementById('cookie-settings');
+  if (settings) {
+    settings.hidden = false;
+    settings.addEventListener('click', consentBanner);
+  }
 }

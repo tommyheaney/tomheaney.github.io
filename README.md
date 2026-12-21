@@ -15,6 +15,7 @@ npm install
 npm run dev      # local preview at http://localhost:5173
 npm run build    # production build into dist/
 npm run deploy   # build and publish to tommywebguy.co.uk
+npm run cv       # rebuild public/cv.pdf from cv/cv.html
 ```
 
 To publish, run `npm run deploy`. It builds the site and pushes `dist/` to the `gh-pages` branch, which GitHub Pages serves at tommywebguy.co.uk.

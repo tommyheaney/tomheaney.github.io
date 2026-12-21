@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<title>Thomas Heaney CV</title>
+<!-- Source for public/cv.pdf. Rebuild with: npm run cv -->
+<style>
+  @font-face { font-family: 'Inter'; src: url('../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations'); font-weight: 100 900; }
+  @font-face { font-family: 'Inter'; src: url('../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2') format('woff2-variations'); font-weight: 100 900; unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: 'Bricolage'; src: url('../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2') format('woff2-variations'); font-weight: 200 800; }
+  @page { size: A4; margin: 13mm 14mm 12mm; }
+  :root { --ink: #17191c; --muted: #5b5f66; --line: #e3e1dc; --accent: #0f8f74; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font: 400 9.4pt/1.42 'Inter', system-ui, sans-serif; color: var(--ink); }
+  h1, h2, h3 { font-family: 'Bricolage', 'Inter', sans-serif; margin: 0; letter-spacing: -0.01em; }
+  a { color: inherit; text-decoration: none; }
+
+  header { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding-bottom: 4mm; border-bottom: 1.5pt solid var(--ink); }
+  h1 { font-size: 25pt; font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
+  .role { margin-top: 1.6mm; font-size: 11pt; font-weight: 600; color: var(--accent); }
+  .contact { list-style: none; margin: 0; padding: 0; text-align: right; font-size: 8.6pt; line-height: 1.55; color: var(--muted); }
+  .contact strong { color: var(--ink); font-weight: 600; }
+
+  .summary { margin: 4mm 0 3.5mm; font-size: 9.8pt; line-height: 1.5; }
+
+  .results { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; margin-bottom: 4.5mm; }
+  .results div { border: 0.75pt solid var(--line); border-radius: 2mm; padding: 2.4mm 2.8mm; }
+  .results b { display: block; font: 700 12.5pt/1.1 'Bricolage', sans-serif; letter-spacing: -0.02em; }
+  .results span { display: block; margin-top: 1mm; font-size: 7.8pt; line-height: 1.3; color: var(--muted); }
+
+  h2 { font-size: 8.4pt; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 2.2mm; padding-top: 1mm; }
+  section { margin-bottom: 4mm; }
+
+  .job { margin-bottom: 3.2mm; break-inside: avoid; }
+  .job__head { display: grid; grid-template-columns: 1fr auto; gap: 4mm; align-items: baseline; }
+  h3 { font-size: 10.6pt; font-weight: 700; }
+  h3 .org { font-weight: 500; color: var(--muted); }
+  .when { font-size: 8.4pt; color: var(--muted); white-space: nowrap; }
+  ul.points { margin: 1.2mm 0 0; padding-left: 4mm; }
+  ul.points li { margin: 0.6mm 0; }
+  ul.points li::marker { color: var(--accent); }
+  .one { margin: 1mm 0 0; }
+
+  .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .projects div { border-left: 1.5pt solid var(--accent); padding: 0.4mm 0 0.4mm 3mm; break-inside: avoid; }
+  .projects h3 { font-size: 10pt; }
+  .projects .tag { display: block; font-size: 7.8pt; color: var(--muted); margin: 0.6mm 0 1mm; }
+  .projects p { margin: 0; font-size: 8.6pt; line-height: 1.4; }
+
+  .two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 7mm; }
+  dl.skills { margin: 0; display: grid; grid-template-columns: 27mm 1fr; gap: 1.1mm 3mm; font-size: 8.8pt; }
+  dl.skills dt { font-weight: 600; }
+  dl.skills dd { margin: 0; color: #33363b; }
+  ul.plain { list-style: none; margin: 0; padding: 0; font-size: 8.8pt; }
+  ul.plain li { margin: 0 0 1.1mm; }
+  .muted { color: var(--muted); }
+  .page-break { break-before: page; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Thomas Heaney</h1>
+    <p class="role">E-commerce Manager &amp; Shopify Developer</p>
+  </div>
+  <ul class="contact">
+    <li><strong>thomas_heaney@hotmail.com</strong></li>
+    <li>tommywebguy.co.uk</li>
+    <li>linkedin.com/in/tommy-heaney-369814136</li>
+    <li>github.com/tommyheaney · Darlington, UK</li>
+  </ul>
+</header>
+
+<p class="summary">E-commerce manager with 15+ years running online retail businesses. I've owned online trading, the website and the team, managed 12 people at a group whose revenue grew from £40M to £65M while I was there, and helped double a business's turnover in a year. I'm commercial first, but hands-on: I build on Shopify and Magento, write custom apps, set up the analytics and make the 3D product visuals myself.</p>
+
+<div class="results">
+  <div><b>£80k → £4M</b><span>Aquabliss turnover, mostly online, as Head of Digital</span></div>
+  <div><b>£500k → £1M</b><span>Lucy Pittaway's annual turnover, doubled in 12 months</span></div>
+  <div><b>£40M → £65M</b><span>Leader group revenue while I ran e-commerce</span></div>
+  <div><b>22,000 SKUs</b><span>moved from VisualSoft to Shopify in one migration</span></div>
+</div>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job__head"><h3>E-Commerce Technical Specialist <span class="org">· Finnmark Sauna</span></h3><span class="when">Sept 2026 – Feb 2027 · 6-month contract</span></div>
+    <ul class="points">
+      <li>Set up GA4 funnels and Google Tag Manager to track drop-off, abandoned baskets and repeat customers, so the leadership team gets accurate figures.</li>
+      <li>Built 3D models of the sauna range, with a view that lets customers look inside each sauna.</li>
+      <li>Part of the full website redesign, improving speed, mobile and the customer journey.</li>
+      <li>Built a product bundler and a shipping app for the site.</li>
+      <li>Running a project with the warehouse team to cut mispicks.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__head"><h3>Freelance Shopify Developer <span class="org">· Remote</span></h3><span class="when">March 2026 – Aug 2026</span></div>
+    <ul class="points">
+      <li>Built and published Bundle Architect, a Shopify app for product bundles and add-ons, alongside final-year study and freelance Shopify work.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__head"><h3>E-Commerce Manager <span class="org">· Leader Online Ltd &amp; Nôsa Bathrooms</span></h3><span class="when">Oct 2024 – March 2026</span></div>
+    <ul class="points">
+      <li>Ran e-commerce trading and the websites for four homeware and bathroom brands; group revenue grew from £40M to £65M during my time there.</li>
+      <li>Managed a team of 12 developers, creatives and IT apprentices, and was the go-to person for anything Shopify.</li>
+      <li>Planned and delivered the promotional calendar and reported KPIs to directors and investors.</li>
+      <li>Cleared old stock worth £50,000 in sales within three months.</li>
+      <li>Led the move of Leader Doors, Leader Floors and Leader Trade from VisualSoft to Shopify, working with external agencies, IT and directors from scoping to go-live.</li>
+      <li>Worked daily in Brightpearl for product, stock and order data across several storefronts, and set up ShipTheory and ShipX for despatch.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__head"><h3>E-Commerce Manager <span class="org">· Lucy Pittaway Ltd</span></h3><span class="when">Sept 2023 – Sept 2024</span></div>
+    <ul class="points">
+      <li>Helped double annual turnover from £500k to £1M through site, product and merchandising changes.</li>
+      <li>Set up weekly, monthly and annual reporting from GA4 and Shopify for the directors.</li>
+      <li>Managed a rebuild of the website, focused on the mobile experience.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__head"><h3>Fulfilment Associate <span class="org">· Amazon MME1, Darlington</span></h3><span class="when">May 2020 – Feb 2023</span></div>
+    <p class="one">Saw high-volume pick, pack and despatch from the floor. Problem Solver, Fire Marshal and First Aider; used Amazon's training scheme to study IT.</p>
+  </div>
+
+  <div class="job">
+    <div class="job__head"><h3>Head of Digital <span class="org">· Aquabliss Bathrooms</span></h3><span class="when">Feb 2009 – May 2020</span></div>
+    <ul class="points">
+      <li>Helped grow the business from £80k to £4M turnover, mainly through online sales.</li>
+      <li>Led a 14-person team across the warehouse, sales, digital and customer service, covering everything from suppliers to packing, despatch and couriers.</li>
+      <li>Built the company's first websites myself (ASP and PHP), then moved it onto Magento.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__head"><h3>UK Technical Manager <span class="org">· Milano | Tab Italy</span></h3><span class="when">June 2006 – Jan 2009</span></div>
+    <p class="one muted">Also: Signalman, Territorial Army (British Army Reserve), 50 Squadron, Nov 2008 – April 2014, part-time. Freelance web developer alongside employment, 2008 – 2023.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Selected projects</h2>
+  <div class="projects">
+    <div>
+      <h3>Doccia</h3>
+      <span class="tag">doccia.co.uk · Magento 2 · live Dec 2026</span>
+      <p>Built and launched a new bathroom store: a custom delivery module (rates by item size, postcode surcharges, next-day by postcode), self-pricing bundles, 1,100+ rule-based cross-sells, and Varnish caching that took the homepage from 1–3s to about 0.1s.</p>
+    </div>
+    <div>
+      <h3>Bundle Architect</h3>
+      <span class="tag">Shopify App Store · launched July 2026</span>
+      <p>My own Shopify app for selling multi-part products as one item. React Router and Polaris admin on Vercel, Cart Transform Functions at checkout, live stock and price sync, CSV bulk edit and discounts, with orders still splitting into real SKUs for Brightpearl.</p>
+    </div>
+    <div>
+      <h3>Finnmark 3D viewer</h3>
+      <span class="tag">finnmarksauna.com · 3D</span>
+      <p>3D models of nine saunas across three ranges, built so customers can turn each one round and look inside before they buy.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Selected migrations</h2>
+  <ul class="points">
+    <li><b>VisualSoft → Shopify: Leader Online.</b> Merged Leader Doors and Leader Floors into one Shopify store (around 22,000 SKUs) and moved Leader Trade onto its own Shopify site. Moved product, customer and order data, kept Brightpearl and shipping integrations running, and mapped redirects to protect search rankings.</li>
+    <li><b>Wix → Shopify: Pellwood, pellwood.uk (2026).</b> Merged separate UK and EU sites into one Shopify store and one product catalogue, and rebuilt product imagery in bulk with Python.</li>
+    <li><b>Bespoke → Magento: Aquabliss Bathrooms.</b> Moved from our own ASP/PHP site to Magento while orders kept flowing to the warehouse.</li>
+  </ul>
+</section>
+
+<div class="two">
+  <section>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Trading</dt><dd>Promotional calendar, merchandising, stock clearance, P&amp;L and KPI reporting to directors and investors</dd>
+      <dt>Analytics</dt><dd>GA4, Google Tag Manager, Looker Studio, Search Console, Google Ads, Klaviyo</dd>
+      <dt>Site performance</dt><dd>Technical SEO, site speed, mobile UX, checkout conversion</dd>
+      <dt>Platforms</dt><dd>Shopify &amp; Shopify Plus, Magento 2, VisualSoft, WooCommerce, Wix</dd>
+      <dt>Development</dt><dd>Liquid, theme builds, custom apps, Shopify Functions and APIs, metafields, PHP, JavaScript, Python</dd>
+      <dt>Systems</dt><dd>Brightpearl, ShipTheory, ShipX, payment gateways, third-party APIs</dd>
+      <dt>Visuals &amp; AI</dt><dd>3D product models and renders, Higgsfield, Claude (Claude Code)</dd>
+      <dt>Leadership</dt><dd>Teams of up to 14 across developers, creatives, warehouse and customer service; external agencies</dd>
+    </dl>
+  </section>
+  <section>
+    <h2>Education &amp; certificates</h2>
+    <ul class="plain">
+      <li><b>BSc (Hons) Computing &amp; IT</b>, The Open University <span class="muted">(final year, completing 2027)</span></li>
+      <li>Google Ads &amp; Analytics Certified <span class="muted">(2025)</span></li>
+      <li>CompTIA A+ IT Technician <span class="muted">(2024)</span></li>
+      <li>Cisco Networking Essentials <span class="muted">(2024)</span></li>
+      <li>Tech Academy diplomas with Distinction <span class="muted">(2024)</span>: Web Developer; HTML, CSS &amp; JavaScript; C#, C++, ASP.NET, SQL</li>
+      <li>NCFE Level 2 Cyber Security <span class="muted">(2023)</span></li>
+    </ul>
+    <h2 style="margin-top:4mm">Interests</h2>
+    <p class="one" style="font-size:8.8pt">Travel and the outdoors, especially the forests and mountains of Czechia.</p>
+  </section>
+</div>
+</body>
+</html>
