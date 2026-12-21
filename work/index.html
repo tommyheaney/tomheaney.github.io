@@ -6,7 +6,7 @@
   <title>Work: case studies | Thomas Heaney</title>
   <meta name="description" content="Case studies from Thomas Heaney: Magento and Shopify builds, a Shopify app, platform migrations, 3D product models and analytics." />
   <link rel="canonical" href="https://tommywebguy.co.uk/work/" />
-  <meta name="theme-color" content="#0b0c0e" />
+  <meta name="theme-color" content="#f4f2ee" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="article" />
@@ -25,20 +25,19 @@
 
   <header class="nav" id="top">
     <div class="wrap nav__inner">
-      <a class="nav__brand" href="/" aria-label="Thomas Heaney, home">
-        <span class="nav__mark" aria-hidden="true">TH</span>
-        <span class="nav__name">Thomas Heaney</span>
-      </a>
-      <nav aria-label="Main">
+      <a class="nav__brand" href="/" aria-label="Thomas Heaney, home"><span class="nav__name">Thomas Heaney</span><span class="nav__role">E-commerce &amp; Shopify</span></a>
+      <nav class="nav__menu" id="nav-menu" aria-label="Main">
         <ul class="nav__links">
-          <li><a href="/#services">What I do</a></li>
           <li><a href="/work/" aria-current="page">Work</a></li>
+          <li><a href="/#services">Services</a></li>
           <li><a href="/#three-d">3D</a></li>
           <li><a href="/#analytics">Analytics</a></li>
           <li><a href="/#experience">Experience</a></li>
+          <li class="nav__m"><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <a class="btn btn--small" href="#contact">Get in touch</a>
+      <a class="btn btn--small nav__cta" href="#contact">Get in touch</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
     </div>
   </header>
 
@@ -47,70 +46,75 @@
       <div class="wrap">
         <p class="eyebrow">Work</p>
         <h1 class="cs-title">Case studies.</h1>
-        <p class="cs-lead">Stores I have built, a Shopify app I launched, and the migrations, analytics and 3D work behind them. Each one covers the brief, what I did and what happened.</p>
+        <p class="cs-lead">A 3D sauna configurator, stores I have built, a Shopify app I launched, and the migrations, analytics and 3D work behind them. Each one covers the brief, what I did and what happened.</p>
       </div>
     </section>
 
-    <section class="section" style="padding-top: 40px;" aria-label="All case studies">
+    <section class="section" style="padding-top: 24px;" aria-label="All case studies">
       <div class="wrap">
+        <a class="feature reveal" href="/work/sauna-builder/">
+          <div class="feature__img"><img src="/img/work/builder/builder-summary.webp" srcset="/img/work/builder/builder-summary-800.webp 800w, /img/work/builder/builder-summary.webp 1600w" sizes="(max-width: 900px) 100vw, 740px" width="1600" height="826" alt="The Sauna Builder: an evening 3D view of a designed sauna beside its parts list and estimate" /></div>
+          <div class="feature__body">
+            <p class="feature__label">Featured · Finnmark Sauna</p>
+            <h2 class="feature__title">Sauna Builder</h2>
+            <p class="feature__lead">A 3D sauna designer I built on my own. Customers describe their room, choose every part, step inside to see it, and leave with a parts list the team can quote a bespoke install from.</p>
+            <ul class="feature__facts"><li><b>7</b>questions to size the room</li><li><b>16</b>build steps in 3D</li><li><b>1</b>person, start to finish</li></ul>
+            <p class="feature__more">Read the case study <span aria-hidden="true">→</span></p>
+          </div>
+        </a>
+
         <div class="wgrid">
           <a class="wcard reveal" href="/work/doccia/">
-            <div class="wcard__img"><img src="/img/work/doccia.webp" srcset="/img/work/doccia-640.webp 640w, /img/work/doccia.webp 1280w" sizes="(max-width: 760px) 100vw, 560px" width="1280" height="800" loading="lazy" alt="Doccia homepage with its bath film" /></div>
+            <div class="wcard__img"><img src="/img/work/doccia.webp" srcset="/img/work/doccia-640.webp 640w, /img/work/doccia.webp 1280w" sizes="(max-width: 760px) 100vw, 600px" width="1280" height="800" loading="lazy" alt="Doccia homepage with its bath film" /></div>
             <div class="wcard__body">
-              <p class="wcard__stat">0.1s<small>homepage load from cache, down from 1–3 seconds</small></p>
-              <h2>Doccia</h2>
-              <p class="wcard__what">Magento 2 build and launch</p>
-              <p class="wcard__more">Read the case study <span aria-hidden="true">→</span></p>
+              <h2 class="wcard__title">Doccia<span aria-hidden="true">→</span></h2>
+              <p class="wcard__what">Magento 2 build</p>
+              <p class="wcard__stat"><b>0.1s homepage load</b> from cache, down from 1–3 seconds.</p>
             </div>
           </a>
           <a class="wcard reveal" href="/work/bundle-architect/">
-            <div class="wcard__img"><img src="/img/work/ba-complex.webp" srcset="/img/work/ba-complex-640.webp 640w, /img/work/ba-complex.webp 1280w" sizes="(max-width: 760px) 100vw, 560px" width="1280" height="800" loading="lazy" alt="Bundle Architect: a toilet bundle built from a pan, cistern and seat" /></div>
+            <div class="wcard__img"><img src="/img/work/ba-complex.webp" srcset="/img/work/ba-complex-640.webp 640w, /img/work/ba-complex.webp 1280w" sizes="(max-width: 760px) 100vw, 600px" width="1280" height="800" loading="lazy" alt="Bundle Architect: a toilet bundle built from a pan, cistern and seat" /></div>
             <div class="wcard__body">
-              <p class="wcard__stat">Live on the App Store<small>designed, built and launched by me in July 2026</small></p>
-              <h2>Bundle Architect</h2>
+              <h2 class="wcard__title">Bundle Architect<span aria-hidden="true">→</span></h2>
               <p class="wcard__what">My own Shopify app</p>
-              <p class="wcard__more">Read the case study <span aria-hidden="true">→</span></p>
+              <p class="wcard__stat"><b>Live on the Shopify App Store.</b> Designed, built and launched by me in July 2026.</p>
             </div>
           </a>
           <a class="wcard reveal" href="/work/finnmark-sauna/">
-            <div class="wcard__img"><img src="/img/3d/renders/ralva-garden-card.webp" srcset="/img/3d/renders/ralva-garden-card-640.webp 640w, /img/3d/renders/ralva-garden-card.webp 1280w" sizes="(max-width: 760px) 100vw, 560px" width="1280" height="800" loading="lazy" alt="Render of a Ralva Large sauna in a summer garden with lavender and a brick wall" /></div>
+            <div class="wcard__img"><img src="/img/3d/renders/ralva-garden-card.webp" srcset="/img/3d/renders/ralva-garden-card-640.webp 640w, /img/3d/renders/ralva-garden-card.webp 1280w" sizes="(max-width: 760px) 100vw, 600px" width="1280" height="800" loading="lazy" alt="Render of a Ralva Large sauna in a summer garden with lavender and a brick wall" /></div>
             <div class="wcard__body">
-              <p class="wcard__stat">9 saunas in 3D<small>that customers can turn round and look inside</small></p>
-              <h2>Finnmark Sauna</h2>
-              <p class="wcard__what">3D product models, GA4 and Shopify apps</p>
-              <p class="wcard__more">Read the case study <span aria-hidden="true">→</span></p>
+              <h2 class="wcard__title">Finnmark Sauna<span aria-hidden="true">→</span></h2>
+              <p class="wcard__what">3D models and renders</p>
+              <p class="wcard__stat"><b>9 saunas in 3D</b> that customers can turn round and look inside, plus Blender renders.</p>
             </div>
           </a>
           <a class="wcard reveal" href="/work/leader-online/">
-            <div class="wcard__img"><img src="/img/work/leaderonline.webp" srcset="/img/work/leaderonline-640.webp 640w, /img/work/leaderonline.webp 1280w" sizes="(max-width: 760px) 100vw, 560px" width="1280" height="800" loading="lazy" alt="Leader Online homepage on Shopify" /></div>
+            <div class="wcard__img"><img src="/img/work/leaderonline.webp" srcset="/img/work/leaderonline-640.webp 640w, /img/work/leaderonline.webp 1280w" sizes="(max-width: 760px) 100vw, 600px" width="1280" height="800" loading="lazy" alt="Leader Online homepage on Shopify" /></div>
             <div class="wcard__body">
-              <p class="wcard__stat">+12% gross sales<small>in the first four weeks on Shopify, against the same weeks a year earlier</small></p>
-              <h2>Leader Online &amp; Nôsa</h2>
-              <p class="wcard__what">VisualSoft to Shopify migration and trading</p>
-              <p class="wcard__more">Read the case study <span aria-hidden="true">→</span></p>
+              <h2 class="wcard__title">Leader Online &amp; Nôsa<span aria-hidden="true">→</span></h2>
+              <p class="wcard__what">Shopify migration</p>
+              <p class="wcard__stat"><b>+12% gross sales</b> in the first four weeks on Shopify, against the same weeks a year earlier.</p>
             </div>
           </a>
           <a class="wcard reveal" href="/work/pellwood/">
-            <div class="wcard__img"><img src="/img/work/pellwood.webp" srcset="/img/work/pellwood-640.webp 640w, /img/work/pellwood.webp 1280w" sizes="(max-width: 760px) 100vw, 560px" width="1280" height="800" loading="lazy" alt="Pellwood drumsticks homepage on pellwood.uk" /></div>
+            <div class="wcard__img"><img src="/img/work/pellwood.webp" srcset="/img/work/pellwood-640.webp 640w, /img/work/pellwood.webp 1280w" sizes="(max-width: 760px) 100vw, 600px" width="1280" height="800" loading="lazy" alt="Pellwood drumsticks homepage on pellwood.uk" /></div>
             <div class="wcard__body">
-              <p class="wcard__stat">2 sites → 1 store<small>separate UK and EU Wix sites merged into one Shopify store</small></p>
-              <h2>Pellwood</h2>
-              <p class="wcard__what">Wix to Shopify migration</p>
-              <p class="wcard__more">Read the case study <span aria-hidden="true">→</span></p>
+              <h2 class="wcard__title">Pellwood<span aria-hidden="true">→</span></h2>
+              <p class="wcard__what">Wix to Shopify</p>
+              <p class="wcard__stat"><b>2 sites into 1 store:</b> separate UK and EU Wix sites merged into one Shopify store.</p>
             </div>
           </a>
           <a class="wcard reveal" href="/work/pustosh/">
-            <div class="wcard__img"><img src="/img/work/pustosh.webp" srcset="/img/work/pustosh-640.webp 640w, /img/work/pustosh.webp 1280w" sizes="(max-width: 760px) 100vw, 560px" width="1280" height="800" loading="lazy" alt="Pustosh band website homepage" /></div>
+            <div class="wcard__img"><img src="/img/work/pustosh.webp" srcset="/img/work/pustosh-640.webp 640w, /img/work/pustosh.webp 1280w" sizes="(max-width: 760px) 100vw, 600px" width="1280" height="800" loading="lazy" alt="Pustosh band website homepage" /></div>
             <div class="wcard__body">
-              <p class="wcard__stat">Live in a day<small>the 2026 rebuild, from brief to the band’s own domain</small></p>
-              <h2>Pustosh</h2>
-              <p class="wcard__what">Band website, design and build</p>
-              <p class="wcard__more">Read the case study <span aria-hidden="true">→</span></p>
+              <h2 class="wcard__title">Pustosh<span aria-hidden="true">→</span></h2>
+              <p class="wcard__what">Band website</p>
+              <p class="wcard__stat"><b>Live in a day:</b> the 2026 rebuild, from brief to the band’s own domain.</p>
             </div>
           </a>
         </div>
 
-        <div class="more reveal" style="margin-top: 72px;">
+        <div class="more reveal">
           <h2 class="more__title">More things I've built</h2>
           <ul class="more__grid">
             <li>
@@ -151,9 +155,38 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap footer__inner">
-      <p>© <span id="year">2026</span> Thomas Heaney</p>
-      <p><button type="button" class="footer__link" id="cookie-settings" hidden>Cookie settings</button> <a href="#top">Back to top ↑</a></p>
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__name">Thomas Heaney</p>
+          <p class="footer__line">E-commerce manager and Shopify developer. I run online shops and build the tech behind them.</p>
+        </div>
+        <div>
+          <p class="footer__h">Case studies</p>
+          <ul>
+            <li><a href="/work/sauna-builder/">Sauna Builder</a></li>
+            <li><a href="/work/doccia/">Doccia</a></li>
+            <li><a href="/work/bundle-architect/">Bundle Architect</a></li>
+            <li><a href="/work/finnmark-sauna/">Finnmark Sauna</a></li>
+            <li><a href="/work/leader-online/">Leader Online &amp; Nôsa</a></li>
+            <li><a href="/work/pellwood/">Pellwood</a></li>
+            <li><a href="/work/pustosh/">Pustosh</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__h">Get in touch</p>
+          <ul>
+            <li><a href="mailto:thomas_heaney@hotmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/tommy-heaney-369814136/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/tommyheaney" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="/cv.pdf" download="Thomas-Heaney-CV.pdf">CV (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p>© <span id="year">2026</span> Thomas Heaney</p>
+        <p><button type="button" class="footer__link" id="cookie-settings" hidden>Cookie settings</button><a href="#top">Back to top ↑</a></p>
+      </div>
     </div>
   </footer>
 </body>

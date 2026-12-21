@@ -28,3 +28,9 @@ The site is live without these. Each one is marked in `index.html` with a `PLACE
 - Six pages under `/work/`: doccia, bundle-architect, finnmark-sauna, leader-online, pellwood, pustosh, plus the `/work/` index.
 - Could still add: a client quote on each page (ask Doccia, Pellwood, Pustosh), before/after shots for Pellwood (old Wix site), and results-led pages for Aquabliss and Lucy Pittaway if there are figures and screenshots to show.
 - The Leader figures (+12% gross sales, +11% orders) are Visualsoft's published four-week numbers, credited and linked on the page.
+
+## Sauna Builder case study (added 21 Dec 2026)
+
+- `/work/sauna-builder/` uses screenshots of the working build only. It deliberately has no link to the Finnmark draft theme.
+- When the builder goes live on finnmarksauna.com, add a "Try it on finnmarksauna.com" button to the page hero (`cs-actions`, like the other case studies) and say it is live in "The result".
+- Screenshots live in `public/img/work/builder/`. The "Your matches" step was left out on purpose: one package card uses a photo that may be the Higgsfield imagery.

@@ -19,3 +19,10 @@ npm run cv       # rebuild public/cv.pdf from cv/cv.html
 ```
 
 To publish, run `npm run deploy`. It builds the site and pushes `dist/` to the `gh-pages` branch, which GitHub Pages serves at tommywebguy.co.uk.
+
+## Design
+
+- Light, editorial look: warm paper `#f4f2ee`, ink `#141414`, one accent `#b23d17`. Tokens are at the top of `src/style.css`.
+- Dark bands (`.section--dark`, the contact section and the footer) re-scope the same tokens, so components need no separate dark rules. The analytics dashboard sits on a dark band so its chart colours stay as validated.
+- Type: Inter Tight (headings) and Inter (body), both self-hosted via `@fontsource-variable`.
+- Share images (`public/og.jpg`, `public/og/*.jpg`) and `apple-touch-icon.png` are rendered in headless Chrome with the site fonts, so they match the site.

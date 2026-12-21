@@ -1,4 +1,4 @@
-import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/inter-tight';
 import '@fontsource-variable/inter';
 import './style.css';
 import { initCharts } from './charts.js';
@@ -22,6 +22,20 @@ const nav = document.querySelector('.nav');
 const onScroll = () => nav && nav.classList.toggle('is-scrolled', window.scrollY > 8);
 onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
+
+/* Mobile menu */
+const toggle = document.querySelector('.nav__toggle');
+if (nav && toggle) {
+  const close = () => { nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false'); toggle.firstChild.textContent = 'Menu'; };
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.firstChild.textContent = open ? 'Close' : 'Menu';
+  });
+  nav.querySelectorAll('.nav__links a').forEach(a => a.addEventListener('click', close));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('is-open')) { close(); toggle.focus(); } });
+  window.matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) close(); });
+}
 
 const navLinks = [...document.querySelectorAll('.nav__links a')];
 const sections = navLinks.filter(a => a.getAttribute('href').startsWith('#')).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
