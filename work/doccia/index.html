@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doccia case study: a Magento 2 bathroom store, built and launched | Thomas Heaney</title>
+  <meta name="description" content="How I built Doccia, a new bathroom store on Magento 2: custom delivery, bundle and size-family modules, rule-based basket suggestions, Varnish speed work and Higgsfield imagery. Live December 2026." />
+  <link rel="canonical" href="https://tommywebguy.co.uk/work/doccia/" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://tommywebguy.co.uk/work/doccia/" />
+  <meta property="og:title" content="Doccia case study: a Magento 2 bathroom store, built and launched | Thomas Heaney" />
+  <meta property="og:description" content="How I built Doccia, a new bathroom store on Magento 2: custom delivery, bundle and size-family modules, rule-based basket suggestions, Varnish speed work and Higgsfield imagery. Live December 2026." />
+  <meta property="og:image" content="https://tommywebguy.co.uk/og/doccia.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="module" crossorigin src="/assets/style-CNtxRqtB.js"></script>
+  <script type="module" crossorigin src="/assets/main-X3omgHZL.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/style-BNPT5NLX.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="/" aria-label="Thomas Heaney, home">
+        <span class="nav__mark" aria-hidden="true">TH</span>
+        <span class="nav__name">Thomas Heaney</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="/#services">What I do</a></li>
+          <li><a href="/work/" aria-current="page">Work</a></li>
+          <li><a href="/#three-d">3D</a></li>
+          <li><a href="/#analytics">Analytics</a></li>
+          <li><a href="/#experience">Experience</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--small" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cs-hero">
+      <div class="wrap">
+        <a class="crumb" href="/work/"><span aria-hidden="true">←</span> All work</a>
+        <p class="eyebrow">Doccia · Bathroom retail · Magento 2</p>
+        <h1 class="cs-title">Building Doccia: a bathroom store that handles the awkward stuff for you.</h1>
+        <p class="cs-lead">Doccia is a new bathroom brand from the people behind Aquabliss. I built the store on Magento 2 and took it live in December 2026. That covered the custom modules, the catalogue, the imagery, and the server work that keeps it fast.</p>
+        <p class="cs-actions"><a class="btn" href="https://doccia.co.uk/" target="_blank" rel="noopener">doccia.co.uk <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <div class="wrap cs-media">
+      <div class="cs-media__pair">
+            <div class="frame">
+              <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>doccia.co.uk</span></div>
+              <video class="frame__video" autoplay muted loop playsinline preload="metadata" poster="/video/doccia-film-poster.webp" aria-label="Doccia homepage film: a freestanding bath in a calm, sunlit room">
+                <source src="/video/doccia-film-1080.webm" type="video/webm" />
+                <source src="/video/doccia-film-720.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="cs-phone"><img src="/img/work/doccia-m-home.webp" width="600" height="1298" loading="lazy" alt="Doccia homepage on a phone" /></div>
+      </div>
+    </div>
+
+    <section class="cs-impact" aria-labelledby="impact-h">
+      <div class="wrap reveal">
+        <h2 class="eyebrow" id="impact-h">At a glance</h2>
+        <ul class="cs-stats"><li><b>0.1s</b><span>homepage served from cache, down from 1–3 seconds</span></li><li><b>1,100+</b><span>basket suggestions set up by rules across 500+ products</span></li><li><b>179</b><span>size families, so a tray range in 31 sizes is one tile</span></li><li><b>6</b><span>custom Magento modules, built for this store</span></li></ul>
+        <p class="cs-source">Figures from my build notes at launch, December 2026.</p>
+      </div>
+    </section>
+
+    <section class="section cs-brief" aria-labelledby="brief-h">
+      <div class="wrap cs-brief__grid">
+        <div class="cs-prose reveal">
+          <p class="eyebrow">The brief</p>
+          <h2 id="brief-h">What needed solving</h2>
+          <p>Doccia needed a full bathroom store, carrying across the Aquabliss range with prices that match. Bathroom products are awkward to sell online: one shower tray comes in dozens of sizes, an enclosure is sold with a tray and a waste, and delivery depends on what is in the van and where it is going.</p><p>The brief was to make all of that disappear for the customer. Show one product, not 31 near-copies. Price bundles from their real parts. Suggest the bits people forget. And keep it fast on a modest two-core server.</p>
+        </div>
+        <dl class="cs-facts reveal"><div><dt>Client</dt><dd>Doccia</dd></div><div><dt>Sector</dt><dd>Bathrooms</dd></div><div><dt>Platform</dt><dd>Magento 2.4.9 (Open Source) on PHP 8.4, with Varnish and OpenSearch</dd></div><div><dt>My role</dt><dd>Build, catalogue, imagery and hosting</dd></div><div><dt>Launched</dt><dd>December 2026</dd></div><div><dt>Website</dt><dd><a href="https://doccia.co.uk/" target="_blank" rel="noopener">doccia.co.uk ↗</a></dd></div></dl>
+      </div>
+    </section>
+
+    <section class="section section--alt cs-build" aria-labelledby="build-h">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="eyebrow">What I built</p>
+          <h2 id="build-h">Six custom modules, one calm-looking shop.</h2>
+        </header>
+
+        <article class="cs-feature reveal">
+          <div class="cs-feature__media">
+            <div class="frame">
+              <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>doccia.co.uk</span></div>
+              <img src="/img/work/doccia-walkin.webp" srcset="/img/work/doccia-walkin-640.webp 640w, /img/work/doccia-walkin.webp 1280w" sizes="(max-width: 900px) 100vw, 640px" width="1280" height="800" loading="lazy" alt="Doccia product page with size and handing options and a delivery date" />
+            </div>
+          </div>
+          <div class="cs-feature__text">
+            <p class="cs-feature__num">01</p>
+            <h3>Delivery that knows what is in the van</h3>
+            <p>A custom delivery module prices each order by the size class of what is in it, adds postcode surcharges, blocks areas the couriers will not reach, and works out next-day eligibility from the postcode.</p><p>The warehouse gets clean pick notes, with add-on parts written as their real stock codes.</p>
+          </div>
+        </article>
+
+        <article class="cs-feature cs-feature--flip reveal">
+          <div class="cs-feature__media">
+            <div class="cs-phone"><img src="/img/work/doccia-m-walkin.webp" width="600" height="1298" loading="lazy" alt="Doccia walk-in shower product page on a phone" /></div>
+          </div>
+          <div class="cs-feature__text">
+            <p class="cs-feature__num">02</p>
+            <h3>Bundles that price themselves</h3>
+            <p>I ported my own Shopify app, <a href="/work/bundle-architect/">Bundle Architect</a>, into Magento. A bundle is built from real products, and its price is the sum of its parts less any saving.</p><p>Change the price of one shower tray and every enclosure bundle that uses it reprices itself. Nobody has to update each bundle by hand.</p>
+          </div>
+        </article>
+
+        <article class="cs-feature reveal">
+          <div class="cs-feature__media">
+            <div class="frame">
+              <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>doccia.co.uk</span></div>
+              <img src="/img/work/doccia-trays.webp" srcset="/img/work/doccia-trays-640.webp 640w, /img/work/doccia-trays.webp 1280w" sizes="(max-width: 900px) 100vw, 640px" width="1280" height="800" loading="lazy" alt="Doccia shower tray category page with filter pills and size families" />
+            </div>
+          </div>
+          <div class="cs-feature__text">
+            <p class="cs-feature__num">03</p>
+            <h3>One tile per range, not 31</h3>
+            <p>Shower trays come in dozens of sizes, and the grid was full of near-identical tiles. A size-family module now shows one tile per range with “N sizes available” and a From price, and puts a size (and handing) picker on the product page.</p><p>Filter by width or depth and every size shows again, so nothing is hidden from people who know what they need.</p>
+          </div>
+        </article>
+
+        <article class="cs-feature cs-feature--flip reveal">
+          <div class="cs-feature__media">
+            <div class="frame">
+              <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>doccia.co.uk</span></div>
+              <img src="/img/work/doccia-vanity.webp" srcset="/img/work/doccia-vanity-640.webp 640w, /img/work/doccia-vanity.webp 1280w" sizes="(max-width: 900px) 100vw, 640px" width="1280" height="800" loading="lazy" alt="Doccia vanity units category page with pill filters" />
+            </div>
+          </div>
+          <div class="cs-feature__text">
+            <p class="cs-feature__num">04</p>
+            <h3>Shopping that helps</h3>
+            <p>Filters sit in a pill bar across the top of every category. Search understands “wc”, “loo” and “sink”. Small badges under each product, like glass thickness or stone resin, are generated from the spec text rather than typed by hand.</p><p>The basket drawer suggests the bits people forget: the right waste for a tray, a tap that matches the basin. Rules set up over 1,100 of these across 500+ products, and the drawer loads them live so it still works behind the page cache.</p>
+          </div>
+        </article>
+
+        <article class="cs-feature cs-feature--text reveal">
+          <div class="cs-feature__text">
+            <p class="cs-feature__num">05</p>
+            <h3>Fast, and staying up</h3>
+            <p>I moved the store to production mode, switched on Varnish full-page caching (the homepage went from 1–3 seconds to about 0.1s), and upgraded it to Magento 2.4.9 on PHP 8.4 with OpenSearch 2.19.</p><p>When the site kept falling over, the cause turned out to be a scraper on thousands of home IP addresses walking every filter combination. A scraper guard now stops it.</p>
+          </div>
+        </article>
+
+        <article class="cs-feature cs-feature--flip reveal">
+          <div class="cs-feature__media">
+            <div class="frame">
+              <div class="frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>doccia.co.uk</span></div>
+              <video class="frame__video" autoplay muted loop playsinline preload="metadata" poster="/video/doccia-film-poster.webp" aria-label="Doccia homepage film">
+                <source src="/video/doccia-film-1080.webm" type="video/webm" />
+                <source src="/video/doccia-film-720.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div class="cs-feature__text">
+            <p class="cs-feature__num">06</p>
+            <h3>Imagery from one world</h3>
+            <p>I made the homepage film with Higgsfield from the real Bella Square bath packshot, with a separate upright cut for phones. Every homepage image shares the same setting: limestone, pale oak, linen and morning light.</p><p>I kept written eco claims off the site, because the CMA’s Green Claims Code needs evidence behind every claim.</p>
+          </div>
+        </article>
+
+        <article class="cs-feature cs-feature--text reveal">
+          <div class="cs-feature__text">
+            <p class="cs-feature__num">07</p>
+            <h3>The back office too</h3>
+            <p>Colour-coded order stages show the team where every order is, with a one-click “set status” for batches and an automatic dispatch email.</p><p>I also brought in the Duravit range: 124 products and 16 toilet sets, built as bundles so their prices follow the real parts.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section cs-result" aria-labelledby="result-h">
+      <div class="wrap cs-prose reveal">
+        <p class="eyebrow">The result</p>
+        <h2 id="result-h">Where it landed</h2>
+        <p>Doccia went live on 11 December 2026 with around 2,000 products. It is fast from cache, it stays up under scraper traffic, and the catalogue team can change a price once instead of forty times.</p>
+        
+        <ul class="tags" style="margin-top: 26px;" aria-label="Tools and skills"><li>Magento 2.4.9</li><li>PHP 8.4</li><li>Varnish</li><li>OpenSearch</li><li>Custom modules</li><li>Python</li><li>Higgsfield</li></ul>
+      </div>
+    </section>
+
+    <section class="cs-next" aria-label="Next case study">
+      <div class="wrap reveal">
+        <a class="cs-next__link" href="/work/bundle-architect/">
+          <div>
+            <p>Next case study</p>
+            <h2>Bundle Architect</h2>
+            <span>My own Shopify app →</span>
+          </div>
+          <img src="/img/work/ba-complex.webp" srcset="/img/work/ba-complex-640.webp 640w, /img/work/ba-complex.webp 1280w" sizes="320px" width="1280" height="800" loading="lazy" alt="" />
+        </a>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap contact__inner reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-h">Need something like this?</h2>
+        <p class="section__sub">I'm open to permanent roles and freelance projects. Email is the quickest way to reach me.</p>
+        <p class="contact__email"><a href="mailto:thomas_heaney@hotmail.com">thomas_heaney@hotmail.com</a></p>
+        <ul class="contact__links">
+          <li><a class="btn btn--ghost" href="https://www.linkedin.com/in/tommy-heaney-369814136/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn btn--ghost" href="https://github.com/tommyheaney" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a class="btn btn--ghost" href="/cv.pdf" download="Thomas-Heaney-CV.pdf">Download my CV <span class="muted-inline">(PDF)</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year">2026</span> Thomas Heaney</p>
+      <p><button type="button" class="footer__link" id="cookie-settings" hidden>Cookie settings</button> <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+</body>
+</html>
