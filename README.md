@@ -2,10 +2,10 @@
 
 Portfolio site for Thomas Heaney: e-commerce manager and Shopify developer.
 
-- Plain HTML, CSS and JavaScript, built with Vite. All the content is in `index.html`, so search engines and link previews can read it.
+- Plain HTML, CSS and JavaScript, built with Vite. The homepage is `index.html`; case studies are `work/<name>/index.html`, and any new folder in `work/` with an `index.html` is picked up by the build automatically. Everything is real HTML, so search engines and link previews can read it.
 - `src/main.js`: navigation, scroll reveals, image gallery, the 3D sauna viewer (Google `<model-viewer>`, only loaded when someone asks for it), and the optional GA4 switch.
 - `src/charts.js`: the sample analytics dashboard (plain SVG, sample data).
-- `public/`: images, the Doccia film, favicon, social share image, robots.txt and sitemap.
+- `public/`: images, the Doccia film, favicon, social share images (`og.jpg` and `og/<case>.jpg`), robots.txt and sitemap (add new case pages to it).
 - Things still to add are listed in [PLACEHOLDERS.md](PLACEHOLDERS.md).
 
 ## Work on it

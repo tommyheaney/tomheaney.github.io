@@ -24,12 +24,12 @@ onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
 
 const navLinks = [...document.querySelectorAll('.nav__links a')];
-const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const sections = navLinks.filter(a => a.getAttribute('href').startsWith('#')).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
 if ('IntersectionObserver' in window && sections.length) {
   const spy = new IntersectionObserver(entries => {
     entries.forEach(e => {
       if (!e.isIntersecting) return;
-      navLinks.forEach(a => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + e.target.id)));
+      navLinks.forEach(a => { if (a.getAttribute('href').startsWith('#')) a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + e.target.id)); });
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   sections.forEach(s => spy.observe(s));

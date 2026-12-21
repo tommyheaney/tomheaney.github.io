@@ -21,6 +21,10 @@ The site is live without these. Each one is marked in `index.html` with a `PLACE
 ## Ideas for later
 
 - Recommendations from LinkedIn as a short testimonials section. This needs you signed in to LinkedIn in Chrome, or quotes pasted in.
-- A short write-up page for each case study (`/work/doccia/` etc.) for search traffic.
 - An email address on your own domain, e.g. `thomas@tommywebguy.co.uk`.
 - Pin your 4–6 best repos on your GitHub profile, and fix the website link there. It currently reads `www.tommywebguy..co.uk`, with two dots.
+
+## Case studies (done 21 Dec 2026)
+- Six pages under `/work/`: doccia, bundle-architect, finnmark-sauna, leader-online, pellwood, pustosh, plus the `/work/` index.
+- Could still add: a client quote on each page (ask Doccia, Pellwood, Pustosh), before/after shots for Pellwood (old Wix site), and results-led pages for Aquabliss and Lucy Pittaway if there are figures and screenshots to show.
+- The Leader figures (+12% gross sales, +11% orders) are Visualsoft's published four-week numbers, credited and linked on the page.
