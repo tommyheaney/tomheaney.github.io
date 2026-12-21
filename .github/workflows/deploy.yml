@@ -1,8 +1,8 @@
 name: Deploy React portfolio to GitHub Pages
 
+# The live site is served from the gh-pages branch (npm run deploy).
+# This workflow only runs if started by hand from the Actions tab.
 on:
-  push:
-    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -27,7 +27,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
           
       - name: Install dependencies
