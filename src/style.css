@@ -50,6 +50,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+[hidden] { display: none !important; }
 img, video { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.1; margin: 0; font-weight: 650; letter-spacing: -0.02em; }
