@@ -4,13 +4,13 @@ The site is live without these. Each one is marked in `index.html` with a `PLACE
 
 | Placeholder | Where on the page | What's needed | Where it goes |
 |---|---|---|---|
-| `render-1`, `render-2`, `render-3` | 3D section, "Renders and 3D environments" | **Your own** sauna renders, 3D environment shots or models (not the Higgsfield garden images on finnmarksauna.com) | Drop them in `incoming/3d/`. Claude converts them and swaps each `<li class="placeholder">` for the real thing |
 | `looker-embed` | Analytics section (optional) | A Looker Studio report built on Google's public GA4 demo data (Google Merchandise Store), shared as "Anyone with the link can view" | Paste the embed `<iframe>` under the sample dashboard |
 
 ## Done
 
 - **CV.** "Download my CV" in the contact section serves `public/cv.pdf`. To change it, edit `cv/cv.html`, then run `npm run cv`. It has no phone number or home address, because it's public.
 - **Google Analytics.** Ready, but switched off. Set `GA4_ID` in `src/main.js` to your `G-…` Measurement ID. A cookie banner then asks each visitor first, and nothing loads unless they click Allow. "Cookie settings" in the footer lets them change their mind (PECR).
+- **3D renders** (21 Dec 2026). Your Blender renders from the thumbdrive are in `public/img/3d/renders/`: the winter garden, the summer garden and the Valma period room. They are on the homepage 3D section and the Finnmark case study, and click to enlarge. The winter garden uses banner A (sun); swap in B (glow) if you pick that one. Never use the Higgsfield photos from finnmarksauna.com.
 - **Pellwood** links to pellwood.uk, the site you built, with a screenshot taken 21 Dec 2026.
 
 ## To confirm

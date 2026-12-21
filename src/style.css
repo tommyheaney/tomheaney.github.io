@@ -328,14 +328,6 @@ strong { font-weight: 600; color: var(--text); }
 .renders h3 { font-size: 26px; }
 .renders .section__sub { margin-top: 8px; font-size: 16px; }
 .renders__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
-.placeholder {
-  display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: 16px;
-  border: 2px dashed rgba(0,0,0,.16); background: repeating-linear-gradient(135deg, transparent 0 14px, rgba(0,0,0,.025) 14px 28px);
-  text-align: center; color: var(--ink-muted); font-weight: 600;
-}
-.placeholder small { font-weight: 500; opacity: .7; }
-@media (max-width: 700px) { .renders__grid { grid-template-columns: 1fr; } .placeholder { aspect-ratio: 16 / 9; } }
-
 /* ---------- Analytics dashboard ---------- */
 .analytics { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: start; }
 .analytics .section__head { margin-bottom: 0; position: sticky; top: 100px; }
@@ -527,4 +519,41 @@ strong { font-weight: 600; color: var(--text); }
   .cs-media__pair .cs-phone { display: none; }
   .cs-next__link { grid-template-columns: minmax(0, 1fr); }
   .cs-next__link img { order: -1; }
+}
+
+/* ---------- Renders and lightbox ---------- */
+.rfig { margin: 0; }
+.rfig figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.section--light .rfig figcaption { color: var(--ink-muted); }
+.zoom { display: block; overflow: hidden; border-radius: 14px; cursor: zoom-in; background: #0f1114; }
+.zoom img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+.zoom:hover img { transform: scale(1.025); }
+.zoom:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.renders__wide { margin-top: 24px; }
+.renders__wide .zoom, .rfig--hero .zoom { aspect-ratio: 2000 / 714; }
+.renders__wide .zoom img, .rfig--hero .zoom img { object-position: 43% 50%; }
+.renders__grid { list-style: none; padding: 0; }
+.renders__grid .zoom { aspect-ratio: 4 / 3; }
+.renders__more { margin-top: 24px; }
+.section--light .renders__more .link { color: var(--ink); }
+.rtrio, .rsteps, .rpair { list-style: none; padding: 0; margin: 0; display: grid; }
+.rtrio { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.rtrio .zoom { aspect-ratio: 1; border-radius: 10px; }
+.rtrio figcaption { margin-top: 6px; font-size: 13px; text-align: center; }
+.rsteps { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.rsteps .zoom { aspect-ratio: 16 / 9; border-radius: 10px; }
+.rsteps figcaption { margin-top: 6px; font-size: 13px; }
+.cs-feature--wide { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+.cs-feature--wide .cs-feature__text { max-width: 780px; }
+.rpair { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.rpair .zoom { aspect-ratio: 4 / 3; }
+.lightbox { padding: 0; border: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
+.lightbox::backdrop { background: rgba(5, 6, 8, .93); }
+.lightbox img { display: block; max-width: 94vw; max-height: 84vh; width: auto; height: auto; margin: 0 auto; border-radius: 10px; }
+.lightbox__cap { margin: 12px auto 0; max-width: 760px; text-align: center; font-size: 14.5px; color: #c9c7c1; }
+.lightbox__close { position: fixed; top: 14px; right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); background: rgba(20,22,26,.85); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+@media (max-width: 700px) {
+  .renders__grid { grid-template-columns: 1fr; }
+  .renders__wide .zoom, .rfig--hero .zoom { aspect-ratio: 16 / 9; }
+  .rpair { grid-template-columns: 1fr; }
 }

@@ -51,6 +51,30 @@ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
 }
 
+/* Render lightbox: any a.zoom opens its full-size image (falls back to a plain link) */
+const zooms = document.querySelectorAll('a.zoom');
+if (zooms.length && typeof HTMLDialogElement === 'function') {
+  const dlg = document.createElement('dialog');
+  dlg.className = 'lightbox';
+  dlg.innerHTML = '<button type="button" class="lightbox__close" aria-label="Close">×</button><img alt="" /><p class="lightbox__cap"></p>';
+  document.body.append(dlg);
+  const big = dlg.querySelector('img');
+  const cap = dlg.querySelector('.lightbox__cap');
+  zooms.forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    const thumb = a.querySelector('img');
+    big.src = thumb.currentSrc || thumb.src;
+    big.alt = thumb.alt;
+    cap.textContent = a.closest('figure')?.querySelector('figcaption')?.textContent || '';
+    dlg.showModal();
+    const full = new Image();
+    full.onload = () => { if (dlg.open) big.src = a.href; };
+    full.src = a.href;
+  }));
+  dlg.addEventListener('click', e => { if (e.target !== big) dlg.close(); });
+  dlg.addEventListener('close', () => big.removeAttribute('src'));
+}
+
 /* Image gallery (Bundle Architect) */
 document.querySelectorAll('[data-gallery]').forEach(g => {
   const main = g.querySelector('.gallery__main');
