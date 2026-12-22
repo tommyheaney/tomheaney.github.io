@@ -567,4 +567,6 @@ q { quotes: "“" "”"; color: var(--text); }
   .viewer__thumbs { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .viewer__thumbs > * { flex: 0 0 30%; scroll-snap-align: start; }
   .services.rail > * { flex-basis: 72%; }
+  /* Cards off to the side of a swipe row never reach the viewport, so they must not wait to fade in */
+  .js :is(.rail, .rtrio, .rsteps, .rpair, .cs-phones) .reveal, .js .reveal:is(.rail, .rtrio, .rsteps, .rpair, .cs-phones) > * { opacity: 1; transform: none; transition: none; }
 }
