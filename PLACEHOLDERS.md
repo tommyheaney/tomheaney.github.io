@@ -16,7 +16,8 @@ The site is live without these. Each one is marked in `index.html` with a `PLACE
 ## To confirm
 
 - **3D sauna models.** The nine models in the 3D viewer are loaded straight from Finnmark's Shopify CDN. Check that Finnmark is happy for you to show them. If they are, consider copying the `.glb` files into `public/models/` so the viewer doesn't break if Finnmark changes them.
-- **Figures** come from your CV: £80k→£4M (Aquabliss), £500k→£1M (Lucy Pittaway), £40M→£65M (Leader group), 22,000 SKUs, £50,000 stock cleared, team sizes.
+- **Figures** come from your CV: £80k→£4M (Aquabliss), £500k→£1M (Lucy Pittaway), £40M→£65M (Leader group), £50,000 stock cleared, team sizes.
+- **No SKU count for the Leader migration.** The user says it was substantially more than 22,000, so no figure is given anywhere (site or CV) until they confirm one.
 
 ## Ideas for later
 
